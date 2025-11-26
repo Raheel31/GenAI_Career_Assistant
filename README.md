@@ -1,18 +1,3 @@
----
-title: GenAI Career Agent
-emoji: 💬
-colorFrom: yellow
-colorTo: purple
-sdk: gradio
-sdk_version: 5.42.0
-app_file: app.py
-pinned: false
-hf_oauth: true
-hf_oauth_scopes:
-- inference-api
-short_description: A generative AI model that acts as a career coach
----
-
 A Resume–Job Fit Analysis chatbot built using **Gradio**, **FAISS Vector Search**, and the **Hugging Face Inference API**.  
 This Space hosts the **GenAI Career Agent**, a generative AI that analyzes user resumes, retrieves structured resume data through a vectorstore (FAISS), and evaluates how well a candidate fits any provided job description.
 
@@ -67,11 +52,6 @@ These features will be integrated into the same RAG pipeline so the model can re
 - **FAISS** Vector Search
 - **HuggingFace Embeddings**
 - **Hugging Face Inference API**
-
-### 🔒 Token Handling
-
-Set secrets in your Space
-
 
 ### 📜 Model Licensing & Notices
 
