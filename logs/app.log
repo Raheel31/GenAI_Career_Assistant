@@ -1,0 +1,617 @@
+2025-11-20 23:08:10,622 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:08:10,622 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:08:17,004 [WARNING] huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-11-20 23:09:49,272 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:09:49,272 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:28:12,897 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-20 23:33:51,442 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:33:51,443 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:34:20,607 [INFO] __main__ - ===== Processing Resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\data\resume_path\Raheel_Rehman.pdf =====
+2025-11-20 23:34:20,610 [ERROR] __main__ - PDF extraction failed for c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\data\resume_path\Raheel_Rehman.pdf: no such file: 'c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\data\resume_path\Raheel_Rehman.pdf'
+2025-11-20 23:34:20,611 [ERROR] __main__ - Resume text empty or unreadable.
+2025-11-20 23:34:20,611 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-20 23:35:01,902 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:35:01,902 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:35:06,186 [INFO] __main__ - ===== Processing Resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf =====
+2025-11-20 23:35:06,295 [INFO] __main__ - Deleted temporary file: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf
+2025-11-20 23:35:06,507 [INFO] __main__ - Resume processed: 1 chunks embedded.
+2025-11-20 23:35:06,532 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-20 23:40:43,380 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:40:43,381 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:40:47,642 [INFO] __main__ - ===== Processing Resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf =====
+2025-11-20 23:40:47,657 [INFO] __main__ - Deleted temporary file: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf
+2025-11-20 23:40:47,739 [INFO] __main__ - Resume processed: 1 chunks embedded.
+2025-11-20 23:40:47,755 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-20 23:46:55,033 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:46:55,033 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:48:39,196 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:48:39,197 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:52:00,466 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-20 23:52:00,466 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-20 23:52:04,710 [INFO] __main__ - ===== Processing LinkedIn Profile: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\linkedin_path\Profile.pdf =====
+2025-11-20 23:52:04,740 [INFO] __main__ - Deleted temporary file: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\linkedin_path\Profile.pdf
+2025-11-20 23:52:04,822 [INFO] __main__ - LinkedIn processed: 1 chunks embedded.
+2025-11-20 23:52:04,824 [INFO] __main__ - Saved LinkedIn FAISS index : c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores\linkedin.index
+2025-11-20 23:52:04,825 [INFO] __main__ - Saved LinkedIn metadata : c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores\linkedin_metadata.json
+2025-11-20 23:52:04,826 [INFO] __main__ - LinkedIn Ingestor Run Complete
+2025-11-21 00:38:17,583 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 00:38:17,583 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:38:21,446 [INFO] __main__ - Initializing Vector Retriever
+2025-11-21 00:39:55,949 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 00:39:55,950 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 00:40:00,364 [INFO] __main__ - Initializing Vector Retriever
+2025-11-21 00:40:00,366 [INFO] __main__ - Loaded Resume vectorstore.
+2025-11-21 00:40:00,367 [INFO] __main__ - Loaded LinkedIn vectorstore.
+2025-11-21 15:51:36,580 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 15:51:36,581 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 15:51:37,195 [INFO] __main__ - ===== Processing Resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf =====
+2025-11-21 15:51:37,267 [INFO] __main__ - Deleted temporary file: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 15:51:37,462 [INFO] __main__ - Resume processed: 3 chunks embedded.
+2025-11-21 15:51:37,463 [INFO] __main__ - Saved FAISS index : c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores\resume.index
+2025-11-21 15:51:37,465 [INFO] __main__ - Saved resume metadata : c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores\resume_metadata.json
+2025-11-21 15:51:37,466 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-21 15:51:59,571 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 15:51:59,572 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 15:51:59,788 [INFO] __main__ - ===== Processing LinkedIn Profile: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\linkedin_path\Profile.pdf =====
+2025-11-21 15:51:59,821 [INFO] __main__ - Deleted temporary file: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\linkedin_path\Profile.pdf
+2025-11-21 15:51:59,990 [INFO] __main__ - LinkedIn processed: 3 chunks embedded.
+2025-11-21 15:51:59,991 [INFO] __main__ - Saved LinkedIn FAISS index : c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores\linkedin.index
+2025-11-21 15:51:59,993 [INFO] __main__ - Saved LinkedIn metadata : c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores\linkedin_metadata.json
+2025-11-21 15:51:59,994 [INFO] __main__ - LinkedIn Ingestor Run Complete
+2025-11-21 15:52:22,742 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 15:52:22,743 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 15:52:22,935 [INFO] __main__ - Initializing Vector Retriever
+2025-11-21 15:52:22,956 [INFO] __main__ - Loaded Resume vectorstore.
+2025-11-21 15:52:22,977 [INFO] __main__ - Loaded LinkedIn vectorstore.
+2025-11-21 17:04:32,172 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 17:04:32,173 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 17:04:38,161 [INFO] __main__ - Initializing Vector Retriever
+2025-11-21 17:04:38,191 [INFO] __main__ - Loaded Resume vectorstore.
+2025-11-21 17:04:38,206 [INFO] __main__ - Loaded LinkedIn vectorstore.
+2025-11-21 17:10:29,060 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 17:10:29,061 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 17:10:33,478 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 17:10:33,479 [INFO] __main__ - Loaded resume.index
+2025-11-21 17:10:33,480 [INFO] __main__ - Loaded resume metadata: 3 chunks
+2025-11-21 17:15:06,951 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 17:15:06,952 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 17:15:13,322 [INFO] __main__ - ===== Processing Resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf =====
+2025-11-21 17:15:13,404 [INFO] __main__ - Deleted temporary file: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 17:15:13,755 [INFO] __main__ - Resume vectorstore saved.
+2025-11-21 17:15:13,756 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-21 17:18:08,136 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 17:18:08,136 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 17:18:12,361 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 17:18:12,363 [INFO] __main__ - Loaded resume.index
+2025-11-21 17:18:12,364 [INFO] __main__ - Loaded resume metadata: 5 chunks
+2025-11-21 18:03:44,489 [INFO] __main__ - Extracting text
+2025-11-21 18:03:44,655 [INFO] __main__ - Cleaning personal info
+2025-11-21 18:03:44,656 [INFO] __main__ - Chunking resume
+2025-11-21 18:03:44,657 [INFO] __main__ - Total chunks created: 7
+2025-11-21 18:03:44,661 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:03:44,661 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:03:49,479 [INFO] __main__ - Embedding chunks
+2025-11-21 18:03:49,807 [INFO] __main__ - Building FAISS index...
+2025-11-21 18:03:49,810 [INFO] __main__ - 
+Resume index build successful
+2025-11-21 18:04:57,914 [INFO] __main__ - Extracting text
+2025-11-21 18:04:58,062 [INFO] __main__ - Cleaning personal info
+2025-11-21 18:04:58,064 [INFO] __main__ - Chunking resume
+2025-11-21 18:04:58,064 [INFO] __main__ - Total chunks created: 7
+2025-11-21 18:04:58,068 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:04:58,068 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:05:02,097 [INFO] __main__ - Embedding chunks
+2025-11-21 18:05:02,385 [INFO] __main__ - Building FAISS index...
+2025-11-21 18:05:02,388 [INFO] __main__ - 
+Resume index build successful
+2025-11-21 18:05:02,388 [INFO] __main__ - Index saved to: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\agents\..\data\vectorstores
+2025-11-21 18:05:02,389 [INFO] __main__ - Metadata saved to: resume_metadata.json
+2025-11-21 18:05:02,389 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-21 18:05:31,838 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:05:31,839 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:05:35,867 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 18:05:35,868 [INFO] __main__ - Loaded resume.index
+2025-11-21 18:05:35,869 [INFO] __main__ - Loaded resume metadata: 7 chunks
+2025-11-21 18:08:32,851 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:08:32,852 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:08:37,314 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 18:08:37,316 [INFO] __main__ - Loaded resume.index
+2025-11-21 18:08:37,317 [INFO] __main__ - Loaded resume metadata: 7 chunks
+2025-11-21 18:10:13,906 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:10:13,907 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:10:17,940 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 18:10:17,941 [INFO] __main__ - Loaded resume.index
+2025-11-21 18:10:17,942 [INFO] __main__ - Loaded resume metadata: 7 chunks
+2025-11-21 18:22:04,939 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:22:04,939 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-21 18:22:09,210 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-21 18:23:57,316 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:23:57,317 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-11-21 18:24:01,596 [INFO] __main__ - Resume Ingestor Run Complete
+2025-11-21 18:24:37,084 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:24:37,084 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:24:41,245 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 18:24:41,246 [INFO] __main__ - Loaded resume.index
+2025-11-21 18:24:41,247 [INFO] __main__ - Loaded resume metadata: 8 chunks
+2025-11-21 18:25:27,769 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 18:25:27,770 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 18:25:31,821 [INFO] __main__ - Initializing Vector Retriever...
+2025-11-21 18:25:31,822 [INFO] __main__ - Loaded resume.index
+2025-11-21 18:25:31,823 [INFO] __main__ - Loaded resume metadata: 8 chunks
+2025-11-21 21:04:35,477 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\..\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:05:20,744 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:05:21,506 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:05:21,506 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:23:42,501 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:23:42,811 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:23:42,812 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:24:54,169 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:24:54,417 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:24:54,418 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:25:33,095 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:25:33,368 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:25:33,368 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:27:20,261 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:27:20,562 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:27:20,563 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:28:55,470 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:28:55,713 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:28:55,713 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:29:06,793 [INFO] httpx - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2025-11-21 21:29:06,794 [INFO] openai._base_client - Retrying request to /embeddings in 0.394946 seconds
+2025-11-21 21:29:08,096 [INFO] httpx - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2025-11-21 21:29:08,097 [INFO] openai._base_client - Retrying request to /embeddings in 0.868206 seconds
+2025-11-21 21:29:09,926 [INFO] httpx - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 429 Too Many Requests"
+2025-11-21 21:31:46,974 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:31:47,208 [INFO] __main__ - Paragraphs extracted: 1
+2025-11-21 21:31:47,208 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:31:47,213 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 21:31:47,213 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 21:31:51,449 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-21 21:31:51,601 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-21 21:31:51,613 [INFO] __main__ - Ingestion complete
+2025-11-21 21:31:51,614 [INFO] __main__ - Ingestion Run Succefull
+2025-11-21 21:39:17,888 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:39:18,120 [INFO] __main__ - Chunks created: 7
+2025-11-21 21:39:18,120 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:39:18,124 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 21:39:18,125 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 21:39:22,543 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-21 21:39:22,691 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-21 21:40:44,374 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:40:44,598 [INFO] __main__ - Chunks created: 7
+2025-11-21 21:40:44,599 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:40:44,603 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 21:40:44,604 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 21:40:48,921 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-21 21:40:49,059 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-21 21:41:23,472 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-21 21:41:23,742 [INFO] __main__ - Chunks created: 7
+2025-11-21 21:41:23,742 [INFO] __main__ - Building FAISS index…
+2025-11-21 21:41:23,746 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-21 21:41:23,747 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-21 21:41:28,372 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-21 21:41:28,532 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-21 21:41:28,541 [INFO] __main__ - Ingestion complete
+2025-11-21 21:41:28,542 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 17:33:44,071 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 17:44:32,121 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 17:44:32,121 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 17:44:51,815 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 17:46:57,348 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 17:46:57,348 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 17:47:14,213 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 17:47:14,213 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 17:47:17,865 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 17:47:17,888 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 17:47:17,895 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 17:47:18,270 [INFO] __main__ - Added 18 GitHub chunks
+2025-11-22 17:47:18,273 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 17:47:18,273 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 18:00:58,107 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:00:58,108 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:02:05,994 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:02:05,994 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:02:11,242 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:02:11,243 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:02:14,485 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 18:02:14,506 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 18:02:14,513 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 18:02:14,548 [INFO] __main__ - Added 1 GitHub chunks
+2025-11-22 18:02:14,552 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 18:02:14,553 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 18:06:05,105 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:06:05,106 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:06:10,493 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:06:10,494 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:06:13,918 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 18:06:13,940 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 18:06:13,947 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 18:06:13,981 [INFO] __main__ - Added 1 GitHub chunks
+2025-11-22 18:06:13,984 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 18:06:13,985 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 18:11:23,657 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:11:23,658 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:14:53,432 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:14:53,433 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:16:03,960 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:16:03,961 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:16:24,791 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:16:24,792 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:16:28,163 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 18:16:28,193 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 18:16:28,200 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 18:16:28,403 [INFO] __main__ - Added 18 GitHub chunks
+2025-11-22 18:16:28,408 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 18:16:28,410 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 18:17:42,192 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-22 18:17:42,414 [INFO] __main__ - Chunks created: 7
+2025-11-22 18:17:42,415 [INFO] __main__ - Building FAISS index…
+2025-11-22 18:17:42,419 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:17:42,419 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:17:46,865 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 18:17:46,890 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 18:17:46,902 [INFO] __main__ - Ingestion complete
+2025-11-22 18:17:46,903 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 18:18:09,339 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:18:09,339 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:18:29,257 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 18:18:29,259 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 18:18:32,831 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 18:18:32,850 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 18:18:32,860 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 18:18:33,028 [INFO] __main__ - Added 18 GitHub chunks
+2025-11-22 18:18:33,030 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 18:18:33,031 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 21:53:20,450 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 21:53:20,451 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 21:53:58,305 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 21:53:58,305 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 21:54:02,199 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 21:54:02,227 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 21:54:02,235 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 21:54:04,134 [INFO] __main__ - Added 151 GitHub chunks
+2025-11-22 21:54:04,138 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 21:54:04,139 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 22:32:04,579 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:32:04,580 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:32:40,217 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 22:32:40,238 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 22:32:40,248 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 22:36:41,330 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:36:41,331 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:37:17,003 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 22:37:17,032 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 22:37:17,042 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 22:43:16,107 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-22 22:43:16,342 [INFO] __main__ - Chunks created: 7
+2025-11-22 22:43:16,343 [INFO] __main__ - Building FAISS index…
+2025-11-22 22:43:16,349 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:43:16,349 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:43:21,587 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 22:43:21,616 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 22:43:21,631 [INFO] __main__ - Ingestion complete
+2025-11-22 22:43:21,632 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 22:48:48,538 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:48:48,539 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:49:09,425 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:49:09,426 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:49:12,891 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 22:49:12,914 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 22:49:12,923 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 22:49:13,108 [INFO] __main__ - Added 18 GitHub chunks
+2025-11-22 22:49:13,111 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 22:49:13,112 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 22:50:48,627 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-22 22:50:48,955 [INFO] __main__ - Chunks created: 7
+2025-11-22 22:50:48,955 [INFO] __main__ - Building FAISS index…
+2025-11-22 22:50:48,960 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:50:48,961 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:50:53,572 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 22:50:53,592 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 22:50:53,603 [INFO] __main__ - Ingestion complete
+2025-11-22 22:50:53,604 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 22:51:10,965 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:51:10,966 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:51:52,957 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 22:51:52,957 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 22:51:56,833 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 22:51:56,854 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 22:51:56,863 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 22:51:58,561 [INFO] __main__ - Added 151 GitHub chunks
+2025-11-22 22:51:58,564 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 22:51:58,565 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 23:03:10,037 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 23:03:10,038 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 23:03:44,393 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 23:03:44,417 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 23:03:44,428 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 23:03:45,954 [INFO] __main__ - Added 121 GitHub chunks
+2025-11-22 23:03:45,958 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 23:03:45,959 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 23:04:36,943 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-22 23:04:37,266 [INFO] __main__ - Chunks created: 7
+2025-11-22 23:04:37,267 [INFO] __main__ - Building FAISS index…
+2025-11-22 23:04:37,272 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 23:04:37,273 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 23:04:41,718 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 23:04:41,743 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 23:04:41,759 [INFO] __main__ - Ingestion complete
+2025-11-22 23:04:41,761 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 23:05:31,614 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 23:05:31,614 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 23:06:01,089 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 23:06:01,120 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 23:06:01,130 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 23:06:02,591 [INFO] __main__ - Added 121 GitHub chunks
+2025-11-22 23:06:02,594 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 23:06:02,595 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 23:11:03,376 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 23:11:03,377 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 23:11:40,512 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 23:11:40,543 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 23:11:40,551 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 23:11:42,133 [INFO] __main__ - Added 128 GitHub chunks
+2025-11-22 23:11:42,137 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 23:11:42,138 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 23:15:42,814 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-22 23:15:43,144 [INFO] __main__ - Chunks created: 7
+2025-11-22 23:15:43,145 [INFO] __main__ - Building FAISS index…
+2025-11-22 23:15:43,150 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 23:15:43,150 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 23:15:47,332 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 23:15:47,360 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 23:15:47,374 [INFO] __main__ - Ingestion complete
+2025-11-22 23:15:47,375 [INFO] __main__ - Ingestion Run Successful
+2025-11-22 23:16:17,704 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-22 23:16:17,705 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-22 23:16:55,264 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-22 23:16:55,286 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-22 23:16:55,296 [INFO] __main__ - Loaded existing FAISS index
+2025-11-22 23:16:56,955 [INFO] __main__ - Added 128 GitHub chunks
+2025-11-22 23:16:56,959 [INFO] __main__ - Vectorstore updated successfully
+2025-11-22 23:16:56,960 [INFO] __main__ - Ingestion Run Successful
+2025-11-23 01:23:55,311 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 01:23:55,313 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 01:23:59,240 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 01:23:59,268 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 01:25:12,791 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 01:25:12,792 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 01:25:16,720 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 01:25:16,757 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 01:26:22,371 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 01:26:22,371 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 01:26:26,445 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 01:26:26,489 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 01:26:28,234 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:26:28,391 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:27:51,912 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 01:27:51,913 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 01:27:56,449 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 01:27:56,481 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 01:27:58,247 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:27:58,320 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:29:50,115 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 01:29:50,115 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 01:29:54,177 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 01:29:54,210 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 01:29:55,995 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:29:56,158 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:30:35,378 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 01:30:35,378 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 01:30:39,458 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 01:30:39,494 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 01:30:40,732 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 01:30:40,779 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 01:30:41,352 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 01:30:41,469 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:19:23,597 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:19:23,598 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:19:28,655 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:19:28,926 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:19:30,677 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:19:30,745 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:19:30,957 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:19:30,978 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:22:22,101 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:22:22,101 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:22:26,196 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:22:26,230 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:22:27,450 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:22:27,496 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:22:28,092 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:22:28,293 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:26:08,404 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:26:08,404 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:26:13,003 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:26:13,037 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:26:14,254 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:26:14,296 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:26:14,899 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:26:15,044 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:26:21,853 [INFO] __main__ - User message received: hello
+2025-11-23 17:26:24,192 [INFO] __main__ - Intent detected: CHAT
+2025-11-23 17:26:38,469 [INFO] __main__ - User message received: i wanna know more about the candidate
+tell me about him
+2025-11-23 17:26:39,770 [INFO] __main__ - Intent detected: CHAT
+2025-11-23 17:29:22,379 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:29:22,380 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:29:26,479 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:29:26,511 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:29:27,677 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:29:27,698 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:29:28,324 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:29:28,565 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:32:10,356 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:32:10,357 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:32:14,506 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:32:14,541 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:32:15,715 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:32:15,762 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:32:16,351 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:32:16,518 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:34:34,623 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:34:34,624 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:34:38,632 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:34:38,662 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:34:39,837 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:34:39,877 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:34:40,497 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:34:40,640 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:35:30,591 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:35:30,591 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:35:35,642 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:35:35,671 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:35:36,841 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:35:36,882 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:35:37,467 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:35:37,628 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:44:34,052 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:44:34,052 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:44:37,955 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:44:37,985 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:44:39,162 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:44:39,200 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:44:39,824 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:44:39,967 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:46:37,739 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:46:37,740 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:46:41,697 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:46:41,727 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:46:42,895 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:46:42,918 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:46:43,524 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:46:43,646 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:48:06,896 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:48:06,897 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:48:10,713 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:48:10,743 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:48:11,936 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:48:11,958 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:48:12,578 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:48:12,714 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:56:16,017 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 17:56:16,018 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 17:56:21,227 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 17:56:21,257 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 17:56:22,403 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 17:56:22,445 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 17:56:23,046 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 17:56:23,253 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:27:57,083 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:27:57,083 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:28:02,064 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:28:02,095 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:28:03,279 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:28:03,326 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:28:03,875 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:28:04,037 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:28:44,482 [WARNING] huggingface_hub.inference._providers._common - Our latest automated health check on model 'mistralai/Mistral-7B-Instruct-v0.3' for provider 'novita' did not complete successfully.  Inference call might fail.
+2025-11-23 19:29:27,122 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:29:27,123 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:29:31,292 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:29:31,321 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:29:32,505 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:29:32,548 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:29:33,094 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:29:33,311 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:34:47,678 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:34:47,679 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:34:51,540 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:34:51,576 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:34:52,728 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:34:52,769 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:34:53,451 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:34:53,611 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:38:25,833 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:38:25,834 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:38:29,855 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:38:29,900 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:38:31,383 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:38:31,438 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:38:31,821 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:38:32,173 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:40:20,843 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:40:20,844 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:40:25,094 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:40:25,124 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:40:26,297 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:40:26,338 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:40:26,886 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:40:27,132 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:50:34,744 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:50:34,745 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:50:38,679 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:50:38,713 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:50:39,903 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:50:39,939 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:50:40,540 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:50:40,745 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:51:48,570 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:51:48,570 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:51:52,733 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:51:52,762 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:51:53,939 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:51:53,973 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:51:54,600 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:51:55,595 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:55:44,979 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-23 19:55:46,140 [INFO] __main__ - Chunks created: 7
+2025-11-23 19:55:46,141 [INFO] __main__ - Building FAISS index…
+2025-11-23 19:55:46,147 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:55:46,148 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:55:50,883 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:55:50,929 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:55:50,957 [INFO] __main__ - Ingestion complete
+2025-11-23 19:55:50,958 [INFO] __main__ - Ingestion Run Successful
+2025-11-23 19:56:57,479 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:56:57,480 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:57:01,460 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:57:01,493 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:57:02,688 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:57:02,720 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:57:03,239 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:57:03,454 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:59:21,082 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 19:59:21,083 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 19:59:25,430 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 19:59:25,460 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 19:59:26,645 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 19:59:26,673 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 19:59:27,322 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 19:59:27,469 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 20:01:15,851 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 20:01:15,852 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 20:01:38,180 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 20:01:38,181 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 20:01:41,608 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 20:01:41,633 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 20:01:41,641 [INFO] __main__ - Loaded existing FAISS index
+2025-11-23 20:01:41,876 [INFO] __main__ - Added 20 GitHub chunks
+2025-11-23 20:01:41,879 [INFO] __main__ - Vectorstore updated successfully
+2025-11-23 20:01:41,879 [INFO] __main__ - Ingestion Run Successful
+2025-11-23 20:02:13,017 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 20:02:13,018 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 20:02:16,941 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 20:02:16,976 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 20:02:18,137 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 20:02:18,178 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 20:02:18,795 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 20:02:18,968 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 20:05:18,436 [INFO] __main__ - Processing resume: c:\Users\rahee\OneDrive\Documents\GitHub\GenAI_Career_Agent\data\resume_path\Raheel_Rehman.pdf
+2025-11-23 20:05:18,758 [INFO] __main__ - Chunks created: 7
+2025-11-23 20:05:18,759 [INFO] __main__ - Building FAISS index…
+2025-11-23 20:05:18,764 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 20:05:18,764 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 20:05:22,980 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 20:05:23,008 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 20:05:23,021 [INFO] __main__ - Ingestion complete
+2025-11-23 20:05:23,021 [INFO] __main__ - Ingestion Run Successful
+2025-11-23 20:05:45,893 [INFO] sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-11-23 20:05:45,893 [INFO] sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-23 20:05:49,915 [INFO] faiss.loader - Loading faiss with AVX2 support.
+2025-11-23 20:05:49,946 [INFO] faiss.loader - Successfully loaded faiss with AVX2 support.
+2025-11-23 20:05:51,091 [INFO] httpx - HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+2025-11-23 20:05:51,137 [INFO] httpx - HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+2025-11-23 20:05:51,809 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+2025-11-23 20:05:51,974 [INFO] httpx - HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
